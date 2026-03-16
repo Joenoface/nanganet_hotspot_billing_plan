@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NangaNet WiFi Billing Plans</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+/* Base */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: linear-gradient(135deg,#0f172a,#020617);
+  color: #f1f5f9;
+  scroll-behavior: smooth;
+}
+
+header {
+  text-align: center;
+  padding: 80px 20px 40px;
+  background: linear-gradient(135deg,#38bdf8,#2563eb);
+  clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+}
+
+header h1 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(0,0,0,0.3);
+}
+
+header p {
+  font-size: 1.2rem;
+  color: #e0f2fe;
+}
+
+/* Container */
+.container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 60px 20px;
+}
+
+/* Card */
+.card {
+  background: rgba(15, 23, 42, 0.95);
+  border-radius: 20px;
+  width: 320px;
+  padding: 40px 25px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+  transition: 0.5s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-15px);
+  box-shadow: 0 25px 50px rgba(0,0,0,0.7);
+}
+
+.card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: linear-gradient(45deg,#38bdf8,#22c55e,#2563eb,#22c55e);
+  animation: rotate 6s linear infinite;
+  z-index: 0;
+  opacity: 0.15;
+}
+
+@keyframes rotate {
+  0% { transform: rotate(0deg);}
+  100% { transform: rotate(360deg);}
+}
+
+.card-content {
+  position: relative;
+  z-index: 1;
+}
+
+.plan {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+.price {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #22c55e;
+  margin-bottom: 25px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+  font-size: 1rem;
+}
+
+.btn {
+  margin-top: 25px;
+  display: block;
+  text-align: center;
+  padding: 15px 0;
+  border-radius: 12px;
+  background: #38bdf8;
+  color: #000;
+  text-decoration: none;
+  font-weight: 700;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #22c55e;
+  color: #fff;
+}
+
+.highlight {
+  border: 2px solid #38bdf8;
+  box-shadow: 0 0 20px #38bdf8;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  color: #94a3b8;
+  border-top: 1px solid rgba(255,255,255,0.1);
+  background: #0f172a;
+}
+
+/* Responsive */
+@media(max-width: 1024px){
+  .container { flex-direction: column; align-items:center; }
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>NangaNet WiFi Billing System</h1>
+<p>Reliable MikroTik Hotspot Solutions with M-Pesa Integration</p>
+</header>
+
+<div class="container">
+
+<div class="card">
+<div class="card-content">
+<div class="plan">Basic Plan</div>
+<div class="price">KES 30,000</div>
+
+<ul>
+<li>MikroTik hotspot integration</li>
+<li>M-Pesa STK Push payments</li>
+<li>Basic WiFi portal</li>
+<li>Automatic internet activation</li>
+<li>Node.js backend</li>
+<li>Flutter web interface</li>
+<li>Basic package creation</li>
+<li>Database setup</li>
+<li>Render deployment</li>
+</ul>
+
+<a class="btn" href="#">Choose Plan</a>
+</div>
+</div>
+
+
+<div class="card highlight">
+<div class="card-content">
+<div class="plan">Standard Plan</div>
+<div class="price">KES 40,000</div>
+
+<ul>
+<li>Everything in Basic</li>
+<li>Modern payment portal UI</li>
+<li>Admin dashboard</li>
+<li>Payment tracking</li>
+<li>User session monitoring</li>
+<li>Custom internet packages</li>
+<li>Automatic user expiration</li>
+<li>Improved security</li>
+<li>System monitoring tools</li>
+</ul>
+
+<a class="btn" href="#">Most Popular</a>
+</div>
+</div>
+
+
+<div class="card">
+<div class="card-content">
+<div class="plan">Professional Plan</div>
+<div class="price">KES 60,000</div>
+
+<ul>
+<li>Everything in Standard</li>
+<li>Advanced admin dashboard</li>
+<li>Usage analytics</li>
+<li>Revenue reports</li>
+<li>Active users monitoring</li>
+<li>Multi-router support</li>
+<li>Hotspot UI optimization</li>
+<li>System performance tuning</li>
+<li>Priority technical support</li>
+</ul>
+
+<a class="btn" href="#">Choose Plan</a>
+</div>
+</div>
+
+</div>
+
+<footer>
+<p>Powered by <span style="color:#38bdf8;">NangaNet</span> • Custom WiFi & Network Solutions</p>
+</footer>
+
+</body>
+</html>
